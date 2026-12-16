@@ -6,6 +6,12 @@ A lightweight Android chess application for playing and evaluating chess positio
 >
 > *Legacy note: this project originally started under the name **Chess Review** before evolving into **EvalChess**.*
 
+## 📥 Download
+
+This app is **not on the Play Store yet** — it's only distributed through GitHub Releases, tagged as **Beta**.
+
+👉 **[Download the latest Beta APK](../../releases)** — look for the release tagged `v1000-beta` (marked **Pre-release**) and grab the `.apk` file from its **Assets**.
+
 ## Why Is the APK So Small?
 * **Base APK (~122 KB):** The initial beta APK is kept ultra-compact because it does not bundle large engine binaries inside the installer.
 * **Optional Engine (~7 MB):** After installing the APK, you can download **Stockfish 18 Lite** directly inside the app via the engine menu/installer.
@@ -18,11 +24,14 @@ A lightweight Android chess application for playing and evaluating chess positio
 * **Settings & Multi-language:** Customize app preferences and language options to suit your needs.
 
 ## How to Install (Beta APK)
-1. Go to the **Releases** page of this repository (`https://github.com/[USERNAME]/[REPO]/releases`).
-2. Download the latest **Pre-release / Beta** `.apk` file.
+1. Go to the **[Releases](../../releases)** page of this repository.
+2. Under the latest release tagged **Beta** (`v1000-beta`), download the `.apk` file from **Assets**.
 3. Enable **Install unknown apps** on your Android device if prompted.
 4. Install the APK and open **EvalChess**.
 5. Open the in-app engine menu to download **Stockfish 18 Lite** (~7 MB).
+
+## Requirements
+- Android 7.0 (API 24) or newer
 
 ## Reporting Bugs & Feedback
 Since this is a beta build, your feedback helps a lot! If you encounter crashes, UI issues, or engine download problems, please open an issue under the **Issues** tab and include:
@@ -31,4 +40,5 @@ Since this is a beta build, your feedback helps a lot! If you encounter crashes,
 * Screenshots (if applicable)
 
 ## License & Credits
-* **EvalChess** — powered by the **Stockfish** chess engine (please refer to Stockfish's official license regarding engine binary distribution).
+* **EvalChess** — license not yet decided.
+* Powered by **[Stockfish](https://stockfishchess.org/)** (`stockfish-18-lite-single`, downloaded on-demand from a CDN), licensed under **GPLv3**.
