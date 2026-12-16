@@ -1,7 +1,10 @@
-# ♚ EvalChess (v1000 beta)
+# ♚ EvalChess `v1000 beta` 🧪 BETA
 
 Aplikasi Android buat analisis game catur pakai Stockfish. Repo ini cuma
 berisi **file APK siap-install**, bukan source code.
+
+> ⚠️ **Status: BETA.** Ini belum rilis stabil — masih ada kemungkinan bug,
+> dan fitur/tampilan bisa berubah di versi berikutnya.
 
 ## Fitur
 
@@ -34,9 +37,9 @@ berisi **file APK siap-install**, bukan source code.
 
 ## Status
 
-Beta — `v1000 beta`. Engine Lite bawaan masih bisa salah baca kombinasi
-taktis yang kompleks dibanding analisis cloud yang lebih dalam (mis.
-chess.com).
+🧪 **Beta** — `v1000 beta`. Engine Lite bawaan masih bisa salah baca
+kombinasi taktis yang kompleks dibanding analisis cloud yang lebih dalam
+(mis. chess.com). Laporkan bug lewat tab **Issues** kalau nemu masalah.
 
 ## Lisensi
 
