@@ -1,46 +1,34 @@
-# ♚ EvalChess `v1000 beta` 🧪 BETA
+# EvalChess (Beta)
 
-Aplikasi Android buat analisis game catur pakai Stockfish. Repo ini cuma
-berisi **file APK siap-install**, bukan source code.
+A lightweight Android chess application for playing and evaluating chess positions and games, powered by an optional in-app download of **Stockfish 18 Lite**.
 
-> ⚠️ **Status: BETA.** Ini belum rilis stabil — masih ada kemungkinan bug,
-> dan fitur/tampilan bisa berubah di versi berikutnya.
+> **Beta Notice:** EvalChess is currently in active **Beta** (`v1000-beta`). Features are still evolving, and bugs or rough edges may occur. Feedback and bug reports are very welcome!
+>
+> *Legacy note: this project originally started under the name **Chess Review** before evolving into **EvalChess**.*
 
-## Fitur
+## Why Is the APK So Small?
+* **Base APK (~122 KB):** The initial beta APK is kept ultra-compact because it does not bundle large engine binaries inside the installer.
+* **Optional Engine (~7 MB):** After installing the APK, you can download **Stockfish 18 Lite** directly inside the app via the engine menu/installer.
+* **Launcher / App Info Note:** Because the engine binary is downloaded separately after installation, the reported app size in your Android launcher or system info may appear minimal before the engine is downloaded.
 
-- **Import game** lewat file PGN atau paste langsung dari clipboard
-- **Analisis per-langkah** dengan evaluation bar & grafik eval sepanjang game
-- **Klasifikasi langkah** ala chess.com (Best, Good, Inaccuracy, Mistake, Blunder,
-  Brilliant, Great, Miss, Excellent, Book) beserta skor akurasi tiap pemain
-- **Stockfish 18 Lite** (jalan lokal di HP, tanpa koneksi internet) — atau
-  pasang engine binary kamu sendiri lewat menu Kelola Engine
-- **Papan interaktif**: mode bebas buat coba variasi, flip board, navigasi
-  langkah (awal/mundur/maju/akhir)
-- **Multi-bahasa**: Indonesia & English
-- Riwayat game tersimpan (menang/kalah/remi)
+## Key Features
+* **Chessboard & Evaluation:** Interactive chessboard with a real-time evaluation bar and evaluation graph.
+* **Game History & Openings:** Manage saved games and explore chess openings.
+* **Engine Management:** Download and manage chess engines (**Stockfish 18 Lite**) directly from inside the app.
+* **Settings & Multi-language:** Customize app preferences and language options to suit your needs.
 
-## Instalasi
+## How to Install (Beta APK)
+1. Go to the **Releases** page of this repository (`https://github.com/[USERNAME]/[REPO]/releases`).
+2. Download the latest **Pre-release / Beta** `.apk` file.
+3. Enable **Install unknown apps** on your Android device if prompted.
+4. Install the APK and open **EvalChess**.
+5. Open the in-app engine menu to download **Stockfish 18 Lite** (~7 MB).
 
-1. Download file `.apk` di halaman [Releases](../../releases) (atau file di
-   repo ini kalau belum ada Releases).
-2. Di HP Android, buka file APK-nya lewat File Manager.
-3. Kalau muncul peringatan "Install blocked"/"Unknown sources", izinkan
-   install dari sumber ini (**Settings → Security/Apps → Install unknown apps**).
-4. Ketuk **Install**, tunggu sampai selesai, lalu buka aplikasinya.
+## Reporting Bugs & Feedback
+Since this is a beta build, your feedback helps a lot! If you encounter crashes, UI issues, or engine download problems, please open an issue under the **Issues** tab and include:
+* Your Android device model & Android version
+* Steps to reproduce the issue
+* Screenshots (if applicable)
 
-> Aplikasi ini nggak didistribusikan lewat Google Play, jadi Android bakal
-> nampilin peringatan standar buat APK di luar Play Store — itu wajar.
-
-## Requirement
-
-- Android 7.0 (API 24) ke atas
-
-## Status
-
-🧪 **Beta** — `v1000 beta`. Engine Lite bawaan masih bisa salah baca
-kombinasi taktis yang kompleks dibanding analisis cloud yang lebih dalam
-(mis. chess.com). Laporkan bug lewat tab **Issues** kalau nemu masalah.
-
-## Lisensi
-
-Belum ditentukan.
+## License & Credits
+* **EvalChess** — powered by the **Stockfish** chess engine (please refer to Stockfish's official license regarding engine binary distribution).
